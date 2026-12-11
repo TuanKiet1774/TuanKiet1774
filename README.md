@@ -76,4 +76,4 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
 
-<img src="https://i.pinimg.com/originals/cc/95/db/cc95db51995bf889d8f2217955c2ec1e.gif" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
+<img src="https://i.pinimg.com/originals/7f/cf/93/7fcf934afb655c2e0c04094a157e5c45.gif" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
