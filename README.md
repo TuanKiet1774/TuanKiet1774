@@ -1,7 +1,3 @@
-<img src="https://i.pinimg.com/originals/ca/26/2e/ca262e0354eea311c41134c3e4bc3bc2.gif" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
-
 <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=35&pause=1499&color=F7473B&center=true&vCenter=true&width=600&height=100&lines=Xin+Ch%C3%A0o+T%C3%B4i+L%C3%A0+TuanKiet1774;Hi%2C+I'm+TuanKiet1774" alt="Typing SVG" /></a>
 </div>
